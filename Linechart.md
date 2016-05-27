@@ -13,6 +13,7 @@ linechart.draw();
 ```
 The available options for the configuration object are described in the [configuration options](#configuration options) section.
 ## Configuration options
+### General configuration
 | Option | Syntax examples | Description | Values | Default value |
 |---|---|---|---|---|
 | `selector` | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated. | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3 | `#chart` |
@@ -22,7 +23,10 @@ The available options for the configuration object are described in the [configu
 | `area` | `false`<br>`true`| Show / hide translucent areas under the lines | Boolean | `false` |
 | `areaOpacity` | `0`<br>`0.4`<br>`1` | Opacity of the areas | Float number between 0 and 1 | `0.4` |
 | maxNumberOfElements | `0` (Unlimited)<br>`150` | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives. | Integer number. 0 means unlimited. | 10 |
-||||||
+| `transitionDuration` | `0`<br>`1000` | Duration of the transition animations in miliseconds. 0 disables the animations. | Integer number | `300` |
+| `xaxis` | See [axes configuration](###Default configuration) | X Axis configuration. See [axes configuration](###Default configuration) | Object | See [default configuration](##Default configuration) |
+| `xaxis` | See [axes configuration](###Default configuration) | Y Axis configuration. See [axes configuration](###Default configuration) | Object | See [default configuration](##Default configuration) || `` | ``<br>`` |  |  | `` |
+| `` | ``<br>`` |  |  | `` |
 
 ## Default configuration
 Here you can see the default configuration object for the line chart:
