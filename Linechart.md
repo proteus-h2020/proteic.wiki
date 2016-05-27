@@ -17,6 +17,7 @@ The available options for the configuration object are described in the [configu
 |---|---|---|---|---|
 | `selector` | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated. | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3 | `#chart` |
 | `width` | `100px`<br>`80%`<br>`auto` | Width of the chart | Any of the possible [CSS height values](https://developer.mozilla.org/en/docs/Web/CSS/height#Values) | `100%` |
+| `height` | `100` | Height of the chart | Integer number | `250` |
 
 ## Default configuration
 Here you can see the default configuration object for the line chart:
