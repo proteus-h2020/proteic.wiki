@@ -18,8 +18,8 @@ The available options for the configuration object are described in the [configu
 | `selector` | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated. | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3 | `#chart` |
 | `width` | `100px`<br>`80%`<br>`auto` | Width of the chart | Any of the possible [CSS height values](https://developer.mozilla.org/en/docs/Web/CSS/height#Values) | `100%` |
 | `height` | `100` | Height of the chart | Integer number | `250` |
-| `colorScale` | `Colors.category7()`<br>`Colors.diverging_spectral1()`<br>`d3.scale.category10()` | Color scale to be applied to the chart. Proteus-charts provides [a set of color scales :art:](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) in adition to D3 color scales. You can also define your own scales if you wish. | [Proteus](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) or [D3](https://github.com/d3/d3/wiki/Ordinal-Scales#categorical-colors) color scales | `Colors.category7()` |
-| `area` | `false`<br>`true`| Show / hide translucent areas under the lines |||
+| `colorScale` | `Colors.category7()`<br>`d3.scale.category10()` | Color scale to be applied to the chart. Proteus-charts provides [a set of color scales :art:](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) in adition to D3 color scales. You can also define your own scales if you wish. | [Proteus](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) or [D3](https://github.com/d3/d3/wiki/Ordinal-Scales#categorical-colors) color scales | `Colors.category7()` |
+| `area` | `false`<br>`true`| Show / hide translucent areas under the lines | Boolean | `false` |
 | `areaOpacity` |||||
 ||||||
 ||||||
