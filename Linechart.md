@@ -14,19 +14,20 @@ linechart.draw();
 The available options for the configuration object are described in the [configuration options](#configuration options) section.
 ## Configuration options
 ### General configuration
-| Option | Syntax examples | Description | Values | Default value |
+| Option | Syntax examples | Description | Values |
 |---|---|---|---|---|
-| `selector` | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated. | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3 | `#chart` |
-| `width` | `100px`<br>`80%`<br>`auto` | Width of the chart | Any of the possible [CSS height values](https://developer.mozilla.org/en/docs/Web/CSS/height#Values) | `100%` |
-| `height` | `100` | Height of the chart | Integer number | `250` |
-| `colorScale` | `Colors.category7()`<br>`d3.scale.category10()` | Color scale to be applied to the chart. Proteus-charts provides [a set of color scales :art:](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) in adition to D3 color scales. You can also define your own scales if you wish. | [Proteus](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) or [D3](https://github.com/d3/d3/wiki/Ordinal-Scales#categorical-colors) color scales | `Colors.category7()` |
-| `area` | `false`<br>`true`| Show / hide translucent areas under the lines | Boolean | `false` |
-| `areaOpacity` | `0`<br>`0.4`<br>`1` | Opacity of the areas | Float number between 0 and 1 | `0.4` |
-| maxNumberOfElements | `0` (Unlimited)<br>`150` | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives. | Integer number. 0 means unlimited. | 10 |
-| `transitionDuration` | `0`<br>`1000` | Duration of the transition animations in miliseconds. 0 disables the animations. | Integer number | `300` |
-| `xaxis` | See [axes configuration](###Default configuration) | X Axis configuration. See [axes configuration](###Default configuration) | Object | See [default configuration](##Default configuration) |
-| `xaxis` | See [axes configuration](###Default configuration) | Y Axis configuration. See [axes configuration](###Default configuration) | Object | See [default configuration](##Default configuration) || `` | ``<br>`` |  |  | `` |
-| `` | ``<br>`` |  |  | `` |
+| `selector` | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated. | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3 |
+| `width` | `100px`<br>`80%`<br>`auto` | Width of the chart | Any of the possible [CSS height values](https://developer.mozilla.org/en/docs/Web/CSS/height#Values) |
+| `height` | `100` | Height of the chart | Integer number |
+| `colorScale` | `Colors.category7()`<br>`d3.scale.category10()` | Color scale to be applied to the chart. Proteus-charts provides [a set of color scales :art:](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) in adition to D3 color scales. You can also define your own scales if you wish. | [Proteus](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) or [D3](https://github.com/d3/d3/wiki/Ordinal-Scales#categorical-colors) color scales |
+| `area` | `false`<br>`true`| Show / hide translucent areas under the lines | Boolean |
+| `areaOpacity` | `0`<br>`0.4`<br>`1` | Opacity of the areas | Float number between 0 and 1 |
+| maxNumberOfElements | `0` (Unlimited)<br>`150` | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives. | Integer number. 0 means unlimited. |
+| `transitionDuration` | `0`<br>`1000` | Duration of the transition animations in miliseconds. 0 disables the animations. | Integer number |
+| `xaxis` | See [axes configuration](###Default configuration) | X Axis configuration. See [axes configuration](###Default configuration) | Object |
+| `xaxis` | See [axes configuration](###Default configuration) | Y Axis configuration. See [axes configuration](###Default configuration) | Object |
+| `` | ``<br>`` |  |  |
+| `` | ``<br>`` |  |  |
 
 ## Default configuration
 Here you can see the default configuration object for the line chart:
