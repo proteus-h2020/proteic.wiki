@@ -19,7 +19,7 @@ The available options for the configuration object are described in the [configu
 
 ## Default configuration
 Here you can see the default configuration object for the line chart:
-```
+```js
 selector: '#chart',
     xaxis: {
       label: 'X',
