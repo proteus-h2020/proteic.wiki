@@ -14,11 +14,12 @@ The available options for the configuration object are described in the [configu
 ## Configuration options
 | Option | Syntax examples | Description | Values |
 |---|---|---|---|
-| `selector` | Selector for the HTML elements where the chart will be generated. | `div`<br>`.chart_container`<br>`#awesome_chart` | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3 |
+| `selector` | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated. | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3 |
 | `width` | `100px`<br>`80%`<br>`auto` | Width of the chart | Any of the possible [CSS height values](https://developer.mozilla.org/en/docs/Web/CSS/height#Values) |
 
-
-
+## Default configuration
+Here you can see the default configuration object for the line chart:
+```
 selector: '#chart',
     xaxis: {
       label: 'X',
@@ -101,3 +102,4 @@ selector: '#chart',
       descending: false,
       prop: 'x'
     }
+```
