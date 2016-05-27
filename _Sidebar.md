@@ -1,7 +1,7 @@
-[Line chart](https://github.com/proteus-h2020/proteus-charts/wiki/Linechart)
-
-[Bar chart](https://github.com/proteus-h2020/proteus-charts/wiki/Barchart)
-
-[Stream graph](https://github.com/proteus-h2020/proteus-charts/wiki/Streamgraph)
-
-[Gauge chart](https://github.com/proteus-h2020/proteus-charts/wiki/Gauge)
+![Proteus logo](https://avatars0.githubusercontent.com/u/16286565?v=3&s=200)
+# Proteus Charts
+## Charts configuration
+- [[Line chart]]
+- [[Bar chart]]
+- [[Stream graph]]
+- [[Gauge]]
