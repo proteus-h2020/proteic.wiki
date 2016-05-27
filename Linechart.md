@@ -1,4 +1,5 @@
 # Line chart
+[Example JSFiddle](https://jsfiddle.net/jorgeyp/wusvfru9/)
 ## Creating a line chart
 ```js
 var linechart = new Linechart(data);
