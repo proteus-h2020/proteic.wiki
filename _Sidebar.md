@@ -3,6 +3,7 @@
 # Proteus Charts
 - [[Home]]
 - [Proteus Charts site](http://proteus-h2020.github.io/proteus-charts/index.html)
+- [Proteus Backend site](http://proteus-h2020.github.io/proteus-backend/index.html)
 - [Proteus site](http://proteus-bigdata.com/)
 
 ## Docs
