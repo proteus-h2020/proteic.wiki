@@ -1,5 +1,5 @@
 # Line chart
-[Example JSFiddle](https://jsfiddle.net/jorgeyp/wusvfru9/)
+[Example JSFiddle :chart_with_upwards_trend:](https://jsfiddle.net/jorgeyp/wusvfru9/)
 ## Creating a line chart
 ```js
 var linechart = new Linechart(data);
