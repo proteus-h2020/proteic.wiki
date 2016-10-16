@@ -17,6 +17,41 @@ You can [download the latest release](https://github.com/proteus-h2020/proteic/r
 Proteic.js can be used with both or streaming data. The data format is the same for both cases and for every chart, although each chart might need a different set of keywords. You can find more information about this topic in the [[Data format]] wiki page and in the individual chart pages.
 
 ### With static data
+As an example, we will create a simple bar chart. You can refer to the [[Bar chart]] documentation for more information or to the other charts pages for the rest of the charts.
+
+To create a bar chart in Proteic.js we need to call the `proteic.Barchart()` object with *some data* and an *optional configuration* object.
+
+First, we create the data in the Proteic.js [[Data format]]:
+
+```js
+var data = [
+  {x: 'SP', key: '- 18', y: 30},
+  {x: 'SP', key: '+ 18 - 35', y: 25},
+  {x: 'SP', key: '+ 35', y: 45},
+  {x: 'FR', key: '- 18', y: 10},
+  {x: 'FR', key: '+ 18 - 35', y: 50},
+  {x: 'FR', key: '+ 35', y: 40},
+];
+```
+
+For this example, we will label the X and Y axes using a configuration object:
+```js
+var config = {
+  xAxisLabel: 'Countries',
+  yAxisLabel: 'People (%)'
+};
+```
+
+We then create a new bar chart with our data and configuration:
+```js
+var barchart = new proteic.Barchart(data, config);
+```
+
+Finally, we draw the bar chart:
+```js
+barchart.draw();
+```
+
 ### With straming data
 
 
