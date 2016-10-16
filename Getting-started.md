@@ -13,4 +13,9 @@ You can [download the latest release](https://github.com/proteus-h2020/proteic/r
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
 ```
 
+## Creating a chart with static data
+Proteic.js can be used with both or streaming data. The data format is the same for both cases and for every chart, although each chart might need a different set of keywords. You can find more information about this topic in the [[Data format]] wiki page and in the individual chart pages.
+
+
+
 
