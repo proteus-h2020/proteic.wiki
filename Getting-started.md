@@ -43,12 +43,10 @@ var data = [
 ];
 ```
 
-For this example, we will label the X and Y axes using a configuration object. We will also specify the `#example-barchart` selector that we used before where the chart will be placed, and a custom size:
+For this example, we will specify the `#example-barchart` selector that we used before where the chart will be placed, and a custom size:
 ```js
 var config = {
-  selector: '#example-barchart'
-  xAxisLabel: 'Countries',
-  yAxisLabel: 'People (%)',
+  selector: '#example-barchart',
   height: 250, width: '100%'
 };
 ```
@@ -62,6 +60,8 @@ Finally, we draw the bar chart:
 ```js
 barchart.draw();
 ```
+
+You can check the result in [this JSFiddle](https://jsfiddle.net/bx3pvdqv/5/).
 
 ### With straming data
 
