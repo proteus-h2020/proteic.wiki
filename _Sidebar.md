@@ -10,6 +10,7 @@
 - [[Getting started]]
 - [[Data format]]
 - [[Data sources]]
+- [[Events]]
 - [[Available Charts]]
   - [[Line chart]]
   - [[Bar chart]]
