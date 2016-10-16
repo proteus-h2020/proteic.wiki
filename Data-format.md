@@ -4,6 +4,15 @@
 Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The following is a list of examples for the current visualisations:
 
 ## Bar chart
+Properties:
+
+| Property | value                  | Type    |
+|----------|------------------------|---------|
+| x        | Category in the X axis | String  |
+| y        | Value in the Y axis    | Numeric |
+| key      | data series            | String  |
+
+Example:
 ```js
 var data = [
   {x: 'SP', key: '- 18', y: 30},
