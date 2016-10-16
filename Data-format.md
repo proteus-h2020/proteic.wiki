@@ -84,6 +84,20 @@ var temporalData = [
 ];
 ```
 ## Gauge
+
+
+It will only take the last value of the array.
+
+| Property | value               | Type    |
+|----------|---------------------|---------|
+| x        | Value of the needle | Numeric |
+
+```js
+var data = [
+  {x: 50}
+];
+```
+
 ## Swimlane
 ## Streamgraph
 ## Sunburst
