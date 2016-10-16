@@ -1,7 +1,7 @@
 # Data format
 > This document applies to version 0.0.1
 
-Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The following is a list of examples for the current visualisations:
+Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The format is valid in both JavaScript and JSON notation. The following is a list of examples for the current visualisations:
 
 ## Bar chart
 
@@ -101,3 +101,23 @@ var data = [
 ## Swimlane
 ## Streamgraph
 ## Sunburst
+
+| Property | Value                      | Type            |
+|----------|----------------------------|-----------------|
+| id       | ID of the node             | String          |
+| parent   | ID of the parent node      | String          |
+| value    | Weight or size of the node | Numeric         |
+| label    | Label of the node          | String          |
+
+```js
+// Note: the IDs are just strings, the numeric notation is an example
+var data = [
+  { "id": "root", "parent": "", "value": "0", "label": "sequences" },
+  { "id": "1", "parent": "root", "value": "50", "label": "home" },
+  { "id": "2", "parent": "root", "value": "0", "label": "about"},
+  { "id": "2.1", "parent": "2", "value": "25", "label": "contact"},
+  { "id": "3", "parent": "root", "value": "0", "label": "product"},
+  { "id": "3.1", "parent": "3", "value": "0", "label": "product"},
+  { "id": "3.1.1", "parent": "3.1", "value": "25", "label": "cart"}
+];
+```
