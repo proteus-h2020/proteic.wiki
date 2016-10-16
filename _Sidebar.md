@@ -11,6 +11,7 @@
 - [[Data format]]
 - [[Data sources]]
 - [[Events]]
+- [[Colors]]
 - [[Available Charts]]
   - [[Line chart]]
   - [[Bar chart]]
