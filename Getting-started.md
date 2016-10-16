@@ -61,7 +61,7 @@ Finally, we draw the bar chart:
 barchart.draw();
 ```
 
-You can check the result in [this JSFiddle](https://jsfiddle.net/bx3pvdqv/5/).
+You can check the result in [this JSFiddle](https://jsfiddle.net/jorgeyp/pdefe99m/).
 
 ### With straming data
 
