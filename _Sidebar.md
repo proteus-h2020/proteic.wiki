@@ -1,12 +1,15 @@
-![Proteus logo](https://avatars0.githubusercontent.com/u/16286565?v=3&s=200)
+![Proteic logo](https://github.com/proteus-h2020/proteic/blob/development/images/proteic.png)
 
-# Proteus Charts
+# Proteic
 - [[Home]]
-- [Proteus Charts site](http://proteus-h2020.github.io/proteus-charts/index.html)
+- [Proteic site](http://proteus-h2020.github.io/proteic/index.html)
 - [Proteus Backend site](http://proteus-h2020.github.io/proteus-backend/index.html)
 - [Proteus site](http://proteus-bigdata.com/)
 
 ## Docs
+- [[Getting started]]
+- [[Data format]]
+- [[Data sources]]
 - [[Line chart]]
 - [[Bar chart]]
 - [[Stream graph]]
