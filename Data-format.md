@@ -1,7 +1,7 @@
 # Data format
 > This document applies to version 0.0.1
 
-Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The format is valid in both JavaScript and JSON notation. The following is a list of examples for the current visualisations:
+Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The format is valid in both JavaScript and JSON notation. The following is a list of examples for the current visualisations, pulled from the `examples` folder:
 
 ## Bar chart
 
@@ -99,7 +99,41 @@ var data = [
 ```
 
 ## Swimlane
+
+```js
+var data = [
+  {key: 'Lane1', x:"2012-01-01",y:"2012-01-03"},
+  {key: 'Lane1', x:"2012-01-05",y:"2012-01-10"},
+  {key: 'Lane1', x:"2012-01-12",y:"2012-01-15"},
+  {key: 'Lane1', x:"2012-01-16",y:"2012-01-20"},
+  {key: 'Lane2', x:"2012-01-01",y:"2012-01-03"},
+  {key: 'Lane2', x:"2012-01-05",y:"2012-01-10"},
+  {key: 'Lane2', x:"2012-01-12",y:"2012-01-12"},
+  {key: 'Lane2', x:"2012-01-13",y:"2012-01-20"}
+}
+```
+
 ## Streamgraph
+
+```js
+var data = [
+  {'key': 'ES', x: '01/08/13', y:30},
+  {'key': 'UK', x: '01/08/13', y:40},
+  {'key': 'ES', x: '01/09/13', y:10},
+  {'key': 'UK', x: '01/09/13', y:10},
+  {'key': 'ES', x: '01/10/13', y:70},
+  {'key': 'UK', x: '01/10/13', y:30},
+  {'key': 'ES', x: '01/11/13', y:50},
+  {'key': 'UK', x: '01/11/13', y:50},
+  {'key': 'ES', x: '01/12/13', y:25},
+  {'key': 'UK', x: '01/12/13', y:75},
+  {'key': 'ES', x: '01/13/13', y:80},
+  {'key': 'UK', x: '01/13/13', y:20},
+  {'key': 'ES', x: '01/14/13', y:90},
+  {'key': 'UK', x: '01/14/13', y:10}
+];
+```
+
 ## Sunburst
 
 | Property | Value                      | Type            |
@@ -119,5 +153,25 @@ var data = [
   { "id": "3", "parent": "root", "value": "0", "label": "product"},
   { "id": "3.1", "parent": "3", "value": "0", "label": "product"},
   { "id": "3.1.1", "parent": "3.1", "value": "25", "label": "cart"}
+];
+```
+
+## Stacked area chart
+```js
+var data = [
+  {'key': 'ES', x: '01/08/13', y:30},
+  {'key': 'UK', x: '01/08/13', y:40},
+  {'key': 'ES', x: '01/09/13', y:10},
+  {'key': 'UK', x: '01/09/13', y:10},
+  {'key': 'ES', x: '01/10/13', y:70},
+  {'key': 'UK', x: '01/10/13', y:30},
+  {'key': 'ES', x: '01/11/13', y:50},
+  {'key': 'UK', x: '01/11/13', y:50},
+  {'key': 'ES', x: '01/12/13', y:25},
+  {'key': 'UK', x: '01/12/13', y:75},
+  {'key': 'ES', x: '01/13/13', y:80},
+  {'key': 'UK', x: '01/13/13', y:20},
+  {'key': 'ES', x: '01/14/13', y:90},
+  {'key': 'UK', x: '01/14/13', y:10}
 ];
 ```
