@@ -19,9 +19,15 @@ Proteic.js can be used with both or streaming data. The data format is the same 
 ### With static data
 As an example, we will create a simple bar chart. You can refer to the [[Bar chart]] documentation for more information or to the other charts pages for the rest of the charts.
 
-To create a bar chart in Proteic.js we need to call the `proteic.Barchart()` object with *some data* and an *optional configuration* object.
+To create a bar chart in Proteic.js we need to call the `proteic.Barchart()` object with *some data* and an *optional configuration* object. We also need a *div* where the chart will be placed. By default, Proteic.js will use a div with a _chart_ id, but for this example we will specify a different selector in the configuration.
 
-First, we create the data in the Proteic.js [[Data format]]:
+First we place a div in our HTML where the chart will appear. For this example it will have a `example-barchart` id:
+
+```html
+<div id='example-barchart'></div>
+```
+
+We then create the data in the Proteic.js [[Data format]]:
 
 ```js
 var data = [
@@ -34,9 +40,10 @@ var data = [
 ];
 ```
 
-For this example, we will label the X and Y axes using a configuration object:
+For this example, we will label the X and Y axes using a configuration object. We will also specify the `#example-barchart` selector that we used before where the chart will be placed:
 ```js
 var config = {
+  selector: '#example-barchart'
   xAxisLabel: 'Countries',
   yAxisLabel: 'People (%)'
 };
