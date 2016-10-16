@@ -7,7 +7,7 @@ You can [download the latest release](https://github.com/proteus-h2020/proteic/r
 <script type="text/javascript" src="proteic.min.js"></script>
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
 ```
- Alternatively, you can get the latest Master version of Proteic.js from [RawGit](http://rawgit.com/):
+ Alternatively, you can get the latest Master version of Proteic.js from [RawGit](http://rawgit.com/). **Warning:** this version may break :sweat_smile::
 ```html
 <script type="text/javascript" src="https://cdn.rawgit.com/proteus-h2020/proteic/master/build/proteic.min.js"></script>
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
@@ -19,7 +19,7 @@ Proteic.js can be used with both or streaming data. The data format is the same 
 ### With static data
 As an example, we will create a simple bar chart. You can refer to the [[Bar chart]] documentation for more information or to the other charts pages for the rest of the charts.
 
-To create a bar chart in Proteic.js we need to call the `proteic.Barchart()` object with *some data* and an *optional configuration* object. We also need a *div* where the chart will be placed. By default, Proteic.js will use a div with a _chart_ id, but for this example we will specify a different selector in the configuration.
+To create a bar chart in Proteic.js we need to call the `proteic.Barchart()` object with **some data** and an **optional configuration** object. We also need a **div** where the chart will be placed. By default, Proteic.js will use a div with a _chart_ id, but for this example we will specify a different selector in the configuration.
 
 First we place a div in our HTML where the chart will appear. For this example it will have a `example-barchart` id:
 
