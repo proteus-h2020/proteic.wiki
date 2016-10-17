@@ -14,6 +14,7 @@
 - [[Configuration]]
  - [[Common parameters]]
  - [[XYAxes configuration]]
+ - [[Markers configuration]]
 - [[Events]]
 - [[Colours]]
 - [[Available visualisations]]
