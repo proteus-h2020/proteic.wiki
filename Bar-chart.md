@@ -19,7 +19,7 @@ chart.draw();
 The default configuration can be found [here](https://github.com/proteus-h2020/proteic/blob/0.0.1/src/utils/defaults/barchart.js).
 
 ### Common configuration
-Barchart uses [[Common parameters]], [[XYAxes configuration]].
+Barchart uses [[Common parameters]], [[XYAxes]].
 
 ### Barchart configuration
 | Option                | Syntax examples | Description                         | Values  |
