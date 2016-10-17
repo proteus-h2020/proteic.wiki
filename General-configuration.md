@@ -14,3 +14,19 @@ The following configuration parameters can be applied to any visualisation.
 |--------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `selector`   | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated.                                                                                                                                                                                        | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3                                                                                     |
 | `colorScale` | `Colors.category7()`<br>`d3.scale.category10()` | Color scale to be applied to the chart. Proteus-charts provides [a set of color scales :art:](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) in adition to D3 color scales. You can also define your own scales if you wish. | [Proteus](https://github.com/proteus-h2020/proteus-charts/wiki/Proteus-color-scales) or [D3](https://github.com/d3/d3/wiki/Ordinal-Scales#categorical-colors) color scales |
+
+## Chart size
+| Option   | Syntax examples            | Description         | Values                                                                                               |
+|----------|----------------------------|---------------------|------------------------------------------------------------------------------------------------------|
+| `width`  | `100px`<br>`80%`<br>`auto` | Width of the chart  | Any of the possible [CSS height values](https://developer.mozilla.org/en/docs/Web/CSS/height#Values) |
+| `height` | `100`                      | Height of the chart | Integer number                                                                                       |
+
+## Margins
+| Option         | Syntax examples            | Description                | Values                                                                                                             |
+|----------------|----------------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------|
+| `marginTop`    | `100px`<br>`80%`<br>`auto` | Top margin of the chart    | Any of the possible [CSS margin-top values](https://developer.mozilla.org/es/docs/Web/CSS/margin-top#Values)       |
+| `marginRight`  | `100px`<br>`80%`<br>`auto` | Right margin of the chart  | Any of the possible [CSS margin-right values](https://developer.mozilla.org/es/docs/Web/CSS/margin-right#Values)   |
+| `marginBottom` | `100px`<br>`80%`<br>`auto` | Bottom margin of the chart | Any of the possible [CSS margin-bottom values](https://developer.mozilla.org/es/docs/Web/CSS/margin-bottom#Values) |
+| `marginLeft`   | `100px`<br>`80%`<br>`auto` | Left margin of the chart   | Any of the possible [CSS margin-left values](https://developer.mozilla.org/es/docs/Web/CSS/margin-left#Values)     |
+
+## Events
