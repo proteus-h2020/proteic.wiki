@@ -1,2 +1,11 @@
-# Gauge chart
-[Example JSFiddle](https://jsfiddle.net/jorgeyp/z780h0kq/)
+<table>
+  <tr>
+    <th colspan="2">Status of this document</th>
+  </tr>
+  <tr>
+    <td>Release</td>
+    <td>0.0.1</td>
+  </tr>
+</table>
+
+[Example JSFiddle](https://jsfiddle.net/jorgeyp/jh87d1c1/)
