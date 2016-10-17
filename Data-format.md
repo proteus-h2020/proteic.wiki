@@ -163,6 +163,13 @@ var data = [
 ```
 
 ## Stacked area chart
+
+| Property | Description  | Type            |
+|----------|--------------|-----------------|
+| key      | Category     | String          |
+| x        | X axis value | Numeric or Date |
+| y        | Y axis value | Date            |
+
 ```js
 var data = [
   {'key': 'ES', x: '01/08/13', y:30},
