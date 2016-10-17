@@ -7,7 +7,14 @@ You can [download the latest release](https://github.com/proteus-h2020/proteic/r
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
 <script type="text/javascript" src="proteic.min.js"></script>
 ```
- Alternatively, you can get the latest Master version of Proteic.js from [RawGit](http://rawgit.com/). **Warning:** this version may break :sweat_smile::
+
+Another option is to use the [RawGit](http://rawgit.com/) CDN pointing to the 0.0.1 release:
+```html
+<script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
+<script type="text/javascript" src="https://cdn.rawgit.com/proteus-h2020/proteic/0.0.1/build/proteic.min.js"></script>
+```
+
+Alternatively, you can get the latest Master version of Proteic.js from [RawGit](http://rawgit.com/). **Warning:** this version may break :sweat_smile::
 ```html
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
 <script type="text/javascript" src="https://cdn.rawgit.com/proteus-h2020/proteic/master/build/proteic.min.js"></script>
