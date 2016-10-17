@@ -5,7 +5,7 @@ Proteic.js uses the same data format for every visualisation. This format is an 
 
 ## Bar chart
 
-| Property | Value                  | Type    |
+| Property | Description            | Type    |
 |----------|------------------------|---------|
 | x        | Category in the X axis | String  |
 | y        | Value in the Y axis    | Numeric |
@@ -27,7 +27,7 @@ var data = [
 ```
 ## Line chart
 
-| Property | Value                  | Type            |
+| Property | Description            | Type            |
 |----------|------------------------|-----------------|
 | x        | Value in the X axis    | Numeric         |
 | y        | Value in the Y axis    | Numeric or Date |
@@ -88,7 +88,7 @@ var temporalData = [
 
 It will only take the last value of the array.
 
-| Property | value               | Type    |
+| Property | Description         | Type    |
 |----------|---------------------|---------|
 | x        | Value of the needle | Numeric |
 
@@ -136,7 +136,7 @@ var data = [
 
 ## Sunburst
 
-| Property | Value                      | Type            |
+| Property | Description                | Type            |
 |----------|----------------------------|-----------------|
 | id       | ID of the node             | String          |
 | parent   | ID of the parent node      | String          |
