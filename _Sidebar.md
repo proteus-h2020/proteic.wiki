@@ -14,12 +14,11 @@
 - [[Available visualisations]]
 - [[Configuration]]
   - [[Common parameters]]
-  - [[XYAxes]]
-  - [[Markers]]
-  - [[Line chart]]
-  - [[Bar chart]]
-    * test
-    * test
+    * [[XYAxes]]
+    * [[Markers]]
+  - Specific parameters
+    * [[Line chart]]
+    * [[Bar chart]]
 - [[Events]]
 - [[Colours]]
 
