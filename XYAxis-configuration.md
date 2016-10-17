@@ -8,7 +8,6 @@
   </tr>
 </table>
 
-# XYAxis
 The following configuration parameters can be applied to any visualisation that uses the XYAxis component.
 
 | Option        | Syntax examples    | Description                                                                | Values                                                 |
