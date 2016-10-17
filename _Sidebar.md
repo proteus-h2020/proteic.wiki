@@ -20,6 +20,11 @@
     * [[Line chart]]
     * [[Bar chart]]
     * [[Stacked area chart]]
+    * [[Streamgraph]]
+    * [[Gauge]]
+    * [[Sunburst]]
+    * [[Swimlane]]
+    * [[Network graph]]
 - [[Events]]
 - [[Colours]]
 
