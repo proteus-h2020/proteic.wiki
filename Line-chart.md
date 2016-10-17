@@ -17,6 +17,8 @@ linechart.draw();
 ```
 
 # Configuration options
+The default configuration can be found [here](https://github.com/proteus-h2020/proteic/blob/0.0.1/src/utils/defaults/linechart.js).
+
 ## General
 | Option                | Syntax examples                                 | Description                                                                                                                                                                                                                                              | Values                                                                                                                                                                     |
 |-----------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -50,10 +52,17 @@ linechart.draw();
 | `yAxisLabel`  | `Speed (m/s)`      | Label for the Y axis                                                       | String                                                 |
 
 ## Style 
+Not applicable as of 0.0.1 release.
 
 ## Markers
+| Option               | Syntax examples | Description                            | Values                    |
+|----------------------|-----------------|----------------------------------------|---------------------------|
+| `markerShape`        | `circle`        | Shape of the markers                   | Only `circle` as of 0.0.1 |
+| `markerSize`         | `5`             | Size of the markers in pixels          | Numeric                   |
+| `markerOutlineWidth` | `2`             | Width of the markers outline in pixesl | Numeric                   |
 
 ## Tooltips
+Not applicable as of 0.0.1 release.
+
 ## Events
-## Sorting
-# Default configuration
+
