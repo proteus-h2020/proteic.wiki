@@ -103,8 +103,8 @@ var data = [
 | Property | Description                | Type   |
 |----------|----------------------------|--------|
 | key      | ID of the lane             | String |
-| x        | Starting date of the event |        |
-| y        | End date of the event      |        |
+| x        | Starting date of the event | Date   |
+| y        | End date of the event      | Date   |
 
 ```js
 var data = [
