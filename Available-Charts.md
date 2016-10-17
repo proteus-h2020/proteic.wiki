@@ -8,3 +8,12 @@
   </tr>
 </table>
 
+- [[Bar chart]]
+- [[Line chart]]
+- [[Stacked area chart]]
+- [[Gauge]]
+- [[Streamgraph]]
+- [[Sunburst]]
+- [[Swimlane]]
+- [[Network graph]]
+
