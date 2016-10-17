@@ -13,7 +13,7 @@
  - [[WebSocket]]
 - [[Configuration]]
  - [[Common parameters]]
- - [[XYAxis configuration]]
+ - [[XYAxes configuration]]
 - [[Events]]
 - [[Colours]]
 - [[Available visualisations]]
