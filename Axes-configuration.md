@@ -10,6 +10,7 @@
 
 # XYAxis
 The following configuration parameters can be applied to any visualisation that uses the XYAxis component.
+
 | Option        | Syntax examples    | Description                                                                | Values                                                 |
 |---------------|--------------------|----------------------------------------------------------------------------|--------------------------------------------------------|
 | `xAxisType`   | `linear`<br>`time` | Type of the X axis. It can oly be linear or temporal                       | `linear` or `time`                                     |
