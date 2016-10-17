@@ -8,8 +8,9 @@
   </tr>
 </table>
 
-The following configuration parameters can be applied to any visualisation.
+The configuration parameters in this page can be applied to any visualisation.
 
+## Selector and color scale
 | Option       | Syntax examples                                 | Description                                                                                                                                                                                                                                              | Values                                                                                                                                                                     |
 |--------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `selector`   | `div`<br>`.chart_container`<br>`#awesome_chart` | Selector for the HTML elements where the chart will be generated.                                                                                                                                                                                        | Tag, class or id [selectors](https://github.com/d3/d3/wiki/Selections) supported by D3                                                                                     |
