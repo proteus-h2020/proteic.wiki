@@ -8,7 +8,7 @@
   </tr>
 </table>
 
-# Creating a linechart
+## Creating a linechart
 ```js
 var linechart = new proteic.Linechart(data);
 linechart.draw();
