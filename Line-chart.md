@@ -25,6 +25,12 @@ linechart.draw();
 | `areaOpacity`         | `0`<br>`0.4`<br>`1`                             | Opacity of the areas                                                                                                                                                                                                                                     | Float number between 0 and 1. 0 means deactivated areas.                                                                                                                   |
 | `maxNumberOfElements` | `0` (Unlimited)<br>`150`                        | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives.                                                                                                            | Integer number. 0 means unlimited.                                                                                                                                         |
 
+## Chart size
+| Option   | Syntax examples            | Description         | Values                                                                                               |
+|----------|----------------------------|---------------------|------------------------------------------------------------------------------------------------------|
+| `width`  | `100px`<br>`80%`<br>`auto` | Width of the chart  | Any of the possible [CSS height values](https://developer.mozilla.org/en/docs/Web/CSS/height#Values) |
+| `height` | `100`                      | Height of the chart | Integer number                                                                                       |
+
 ## Margins 
 | Option         | Syntax examples            | Description                | Values                                                                                                             |
 |----------------|----------------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------|
