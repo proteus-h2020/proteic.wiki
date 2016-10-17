@@ -36,11 +36,11 @@ linechart.draw();
 
 ## Margins 
 | Option | Syntax examples | Description | Values |
-|----------|--------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------|
-| `top` | `100px``80%``auto` | Top margin of the chart | Any of the possible [CSS margin-top values](https://developer.mozilla.org/es/docs/Web/CSS/margin-top#Values) |
-| `right` | `100px``80%``auto` | Right margin of the chart | Any of the possible [CSS margin-right values](https://developer.mozilla.org/es/docs/Web/CSS/margin-right#Values) |
-| `bottom` | `100px``80%``auto` | Bottom margin of the chart | Any of the possible [CSS margin-bottom values](https://developer.mozilla.org/es/docs/Web/CSS/margin-bottom#Values) |
-| `left` | `100px``80%``auto` | Left margin of the chart | Any of the possible [CSS margin-left values](https://developer.mozilla.org/es/docs/Web/CSS/margin-left#Values) |
+|----------|----------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------|
+| `top` | `100px` `80%` `auto` | Top margin of the chart | Any of the possible [CSS margin-top values](https://developer.mozilla.org/es/docs/Web/CSS/margin-top#Values) |
+| `right` | `100px` `80%` `auto` | Right margin of the chart | Any of the possible [CSS margin-right values](https://developer.mozilla.org/es/docs/Web/CSS/margin-right#Values) |
+| `bottom` | `100px` `80%` `auto` | Bottom margin of the chart | Any of the possible [CSS margin-bottom values](https://developer.mozilla.org/es/docs/Web/CSS/margin-bottom#Values) |
+| `left` | `100px` `80%` `auto` | Left margin of the chart | Any of the possible [CSS margin-left values](https://developer.mozilla.org/es/docs/Web/CSS/margin-left#Values) |
 
 ## Axes 
 ## Style 
