@@ -11,6 +11,7 @@
 - [[Data format]]
 - [[Data sources]]
  - [[WebSocket]]
+- [[Configuration]]
 - [[Events]]
 - [[Colours]]
 - [[Available Charts]]
