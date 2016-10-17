@@ -13,13 +13,13 @@ This page describes the configuration process applicable for every visualisation
 # Configuration object
 You can pass a configuration object to the constructor of each new chart. For example:
 ```js
-var chart = new Linechart(data, { width: 100, area: true });
+var chart = new proteic.Linechart(data, { width: 100, area: true });
 ```
 
 # Configuration API
 The configuration of the chart can also be modified after its creation using the configuration API. Each chart provides a set of methods named after the properties in its configuration object. You can chain the calls to this methods like the following example:
 ```js
-var chart = new Linechart(data, {width: 100});
+var chart = new proteic.Linechart(data, {width: 100});
 chart
   .width(200)
   .area(false);
