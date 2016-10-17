@@ -100,6 +100,12 @@ var data = [
 
 ## Swimlane
 
+| Property | Description                | Type   |
+|----------|----------------------------|--------|
+| key      | ID of the lane             | String |
+| x        | Starting date of the event |        |
+| y        | End date of the event      |        |
+
 ```js
 var data = [
   {key: 'Lane1', x:"2012-01-01",y:"2012-01-03"},
