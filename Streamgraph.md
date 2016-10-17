@@ -19,7 +19,7 @@ chart.draw();
 The default configuration can be found [here](https://github.com/proteus-h2020/proteic/blob/0.0.1/src/utils/defaults/streamgraph.js).
 
 ### Common configuration
-Linechart uses [[Common parameters]], [[XYAxes]].
+Streamgraph uses [[Common parameters]], [[XYAxes]].
 
 ### Streamgraph configuration
 | Option                | Syntax examples                                 | Description                                                                                                                                                                                                                                              | Values                                                                                                                                                                     |
