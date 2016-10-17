@@ -19,6 +19,7 @@
   - Specific parameters
     * [[Line chart]]
     * [[Bar chart]]
+    * [[Stacked area chart]]
 - [[Events]]
 - [[Colours]]
 
