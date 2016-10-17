@@ -11,6 +11,15 @@
 
 Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The format is valid in both JavaScript and JSON notation. The following is a list of examples for the current visualisations, pulled from the `examples` folder:
 
+- [Bar chart](#bar-chart)
+- [Line chart](#line-chart)
+- [Stacked area chart](#stacked-area-chart)
+- [Gauge](#gauge)
+- [Streamgraph](#streamgraph)
+- [Sunburst](#sunburst)
+- [Swimlane](#swimlane)
+- [Network graph](#network-graph)
+
 # Bar chart
 
 | Property | Description            | Type    |
