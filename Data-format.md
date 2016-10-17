@@ -83,6 +83,34 @@ var temporalData = [
   {key:'serie2', x: '01/14/16', y: 5}
 ];
 ```
+
+## Stacked area chart
+
+| Property | Description  | Type            |
+|----------|--------------|-----------------|
+| key      | Category     | String          |
+| x        | X axis value | Numeric or Date |
+| y        | Y axis value | Date            |
+
+```js
+var data = [
+  {'key': 'ES', x: '01/08/13', y:30},
+  {'key': 'UK', x: '01/08/13', y:40},
+  {'key': 'ES', x: '01/09/13', y:10},
+  {'key': 'UK', x: '01/09/13', y:10},
+  {'key': 'ES', x: '01/10/13', y:70},
+  {'key': 'UK', x: '01/10/13', y:30},
+  {'key': 'ES', x: '01/11/13', y:50},
+  {'key': 'UK', x: '01/11/13', y:50},
+  {'key': 'ES', x: '01/12/13', y:25},
+  {'key': 'UK', x: '01/12/13', y:75},
+  {'key': 'ES', x: '01/13/13', y:80},
+  {'key': 'UK', x: '01/13/13', y:20},
+  {'key': 'ES', x: '01/14/13', y:90},
+  {'key': 'UK', x: '01/14/13', y:10}
+];
+```
+
 ## Gauge
 
 
@@ -162,29 +190,3 @@ var data = [
 ];
 ```
 
-## Stacked area chart
-
-| Property | Description  | Type            |
-|----------|--------------|-----------------|
-| key      | Category     | String          |
-| x        | X axis value | Numeric or Date |
-| y        | Y axis value | Date            |
-
-```js
-var data = [
-  {'key': 'ES', x: '01/08/13', y:30},
-  {'key': 'UK', x: '01/08/13', y:40},
-  {'key': 'ES', x: '01/09/13', y:10},
-  {'key': 'UK', x: '01/09/13', y:10},
-  {'key': 'ES', x: '01/10/13', y:70},
-  {'key': 'UK', x: '01/10/13', y:30},
-  {'key': 'ES', x: '01/11/13', y:50},
-  {'key': 'UK', x: '01/11/13', y:50},
-  {'key': 'ES', x: '01/12/13', y:25},
-  {'key': 'UK', x: '01/12/13', y:75},
-  {'key': 'ES', x: '01/13/13', y:80},
-  {'key': 'UK', x: '01/13/13', y:20},
-  {'key': 'ES', x: '01/14/13', y:90},
-  {'key': 'UK', x: '01/14/13', y:10}
-];
-```
