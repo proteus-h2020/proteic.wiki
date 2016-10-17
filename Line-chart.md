@@ -35,12 +35,12 @@ linechart.draw();
 | `sortData` | See [sorting configuration](##sorting) | Sorting configuration. See [sorting configuration](##sorting) | Object |
 
 ## Margins 
-| Option | Syntax examples | Description | Values |
-|----------|----------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------|
-| `top` | `100px` `80%` `auto` | Top margin of the chart | Any of the possible [CSS margin-top values](https://developer.mozilla.org/es/docs/Web/CSS/margin-top#Values) |
-| `right` | `100px` `80%` `auto` | Right margin of the chart | Any of the possible [CSS margin-right values](https://developer.mozilla.org/es/docs/Web/CSS/margin-right#Values) |
-| `bottom` | `100px` `80%` `auto` | Bottom margin of the chart | Any of the possible [CSS margin-bottom values](https://developer.mozilla.org/es/docs/Web/CSS/margin-bottom#Values) |
-| `left` | `100px` `80%` `auto` | Left margin of the chart | Any of the possible [CSS margin-left values](https://developer.mozilla.org/es/docs/Web/CSS/margin-left#Values) |
+| Option         | Syntax examples            | Description                | Values                                                                                                             |
+|----------------|----------------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------|
+| `marginTop`    | `100px`<br>`80%`<br>`auto` | Top margin of the chart    | Any of the possible [CSS margin-top values](https://developer.mozilla.org/es/docs/Web/CSS/margin-top#Values)       |
+| `marginRight`  | `100px`<br>`80%`<br>`auto` | Right margin of the chart  | Any of the possible [CSS margin-right values](https://developer.mozilla.org/es/docs/Web/CSS/margin-right#Values)   |
+| `marginBottom` | `100px`<br>`80%`<br>`auto` | Bottom margin of the chart | Any of the possible [CSS margin-bottom values](https://developer.mozilla.org/es/docs/Web/CSS/margin-bottom#Values) |
+| `marginLeft`   | `100px`<br>`80%`<br>`auto` | Left margin of the chart   | Any of the possible [CSS margin-left values](https://developer.mozilla.org/es/docs/Web/CSS/margin-left#Values)     |
 
 ## Axes 
 ## Style 
