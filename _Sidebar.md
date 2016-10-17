@@ -12,6 +12,8 @@
 - [[Data sources]]
  - [[WebSocket]]
 - [[Configuration]]
+ - [[General configuration]]
+ - [[Axes configuration]]
 - [[Events]]
 - [[Colours]]
 - [[Available visualisations]]
