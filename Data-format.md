@@ -1,9 +1,8 @@
-# Data format
 > This document applies to version 0.0.1
 
 Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The format is valid in both JavaScript and JSON notation. The following is a list of examples for the current visualisations, pulled from the `examples` folder:
 
-## Bar chart
+# Bar chart
 
 | Property | Description            | Type    |
 |----------|------------------------|---------|
@@ -25,7 +24,7 @@ var data = [
   {x: 'BR', key: '+ 35', y: 40}
 ];
 ```
-## Line chart
+# Line chart
 
 | Property | Description            | Type            |
 |----------|------------------------|-----------------|
@@ -84,7 +83,7 @@ var temporalData = [
 ];
 ```
 
-## Stacked area chart
+# Stacked area chart
 
 | Property | Description  | Type            |
 |----------|--------------|-----------------|
@@ -111,7 +110,7 @@ var data = [
 ];
 ```
 
-## Gauge
+# Gauge
 
 
 It will only take the last value of the array.
@@ -126,7 +125,7 @@ var data = [
 ];
 ```
 
-## Swimlane
+# Swimlane
 
 | Property | Description                | Type   |
 |----------|----------------------------|--------|
@@ -147,7 +146,7 @@ var data = [
 }
 ```
 
-## Streamgraph
+# Streamgraph
 
 ```js
 var data = [
@@ -168,7 +167,7 @@ var data = [
 ];
 ```
 
-## Sunburst
+# Sunburst
 
 | Property | Description                | Type            |
 |----------|----------------------------|-----------------|
