@@ -40,8 +40,19 @@ linechart.draw();
 | `marginLeft`   | `100px`<br>`80%`<br>`auto` | Left margin of the chart   | Any of the possible [CSS margin-left values](https://developer.mozilla.org/es/docs/Web/CSS/margin-left#Values)     |
 
 ## Axes 
+| Option        | Syntax examples    | Description                                                                | Values                                                 |
+|---------------|--------------------|----------------------------------------------------------------------------|--------------------------------------------------------|
+| `xAxisType`   | `linear`<br>`time` | Type of the X axis. It can oly be linear or temporal                       | `linear` or `time`                                     |
+| `xAxisFormat` | `%m/%d/%y`         | Format of the temporal X axis. It's only used if the axis type is temporal | [D3 date format](https://github.com/d3/d3-time-format) |
+| `xAxisLabel`  | `Speed (m/s)`      | Label for the X axis                                                       | String                                                 |
+| `yAxisType`   | `linear`<br>`time` | Type of the Y axis. It can oly be linear or temporal                       | `linear` or `time`                                     |
+| `yAxisFormat` | `%d`               | Format of the temporal Y axis. It's only used if the axis type is temporal | [D3 date format](https://github.com/d3/d3-time-format) |
+| `yAxisLabel`  | `Speed (m/s)`      | Label for the Y axis                                                       | String                                                 |
+
 ## Style 
+
 ## Markers
+
 ## Tooltips
 ## Events
 ## Sorting
