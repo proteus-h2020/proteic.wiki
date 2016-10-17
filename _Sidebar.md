@@ -10,6 +10,7 @@
 - [[Getting started]]
 - [[Data format]]
 - [[Data sources]]
+ - [[WebSocket]]
 - [[Events]]
 - [[Colours]]
 - [[Available Charts]]
