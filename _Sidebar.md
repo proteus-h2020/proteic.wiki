@@ -14,7 +14,7 @@
 - [[Configuration]]
 - [[Events]]
 - [[Colours]]
-- [[Available Charts]]
+- [[Available visualisations]]
   - [[Line chart]]
   - [[Bar chart]]
   - [[Stream graph]]
