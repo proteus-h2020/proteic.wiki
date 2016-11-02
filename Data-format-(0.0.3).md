@@ -19,14 +19,15 @@ Proteic.js uses the same data format for every visualisation. This format is an 
 - [Sunburst](#sunburst)
 - [Swimlane](#swimlane)
 - [Network graph](#network-graph)
+- [Scatterplot](##scatterplot)
 
-# Bar chart
+## Bar chart
 
-| Property | Description            | Type    |
-|----------|------------------------|---------|
-| x        | Category in the X axis | String  |
-| y        | Value in the Y axis    | Numeric |
-| key      | Data series            | String  |
+| Property | Description                | Type    |
+|----------|----------------------------|---------|
+| key      | Data series keys or groups | String  |
+| x        | Category in the X axis     | String  |
+| y        | Value in the Y axis        | Numeric |
 
 Example:
 ```js
@@ -42,13 +43,13 @@ var data = [
   {x: 'BR', key: '+ 35', y: 40}
 ];
 ```
-# Line chart
+## Line chart
 
 | Property | Description            | Type            |
 |----------|------------------------|-----------------|
+| key      | Data series or groups  | String          |
 | x        | Value in the X axis    | Numeric         |
 | y        | Value in the Y axis    | Numeric or Date |
-| key      | Data series            | String          |
 
 ```js
 var dataArea = [
@@ -101,7 +102,7 @@ var temporalData = [
 ];
 ```
 
-# Stacked area chart
+## Stacked area chart
 
 | Property | Description  | Type            |
 |----------|--------------|-----------------|
@@ -128,43 +129,49 @@ var data = [
 ];
 ```
 
-# Gauge
+## Gauge
 
 
 It will only take the last value of the array.
 
 | Property | Description         | Type    |
 |----------|---------------------|---------|
-| x        | Value of the needle | Numeric |
+| value    | Value of the needle | Numeric |
 
 ```js
 var data = [
-  {x: 50}
+  {value: 50}
 ];
 ```
 
-# Swimlane
+## Swimlane
 
 | Property | Description                | Type   |
 |----------|----------------------------|--------|
 | key      | ID of the lane             | String |
-| x        | Starting date of the event | Date   |
-| y        | End date of the event      | Date   |
+| start    | Starting date of the event | Date   |
+| end      | End date of the event      | Date   |
 
 ```js
 var data = [
-  {key: 'Lane1', x:"2012-01-01",y:"2012-01-03"},
-  {key: 'Lane1', x:"2012-01-05",y:"2012-01-10"},
-  {key: 'Lane1', x:"2012-01-12",y:"2012-01-15"},
-  {key: 'Lane1', x:"2012-01-16",y:"2012-01-20"},
-  {key: 'Lane2', x:"2012-01-01",y:"2012-01-03"},
-  {key: 'Lane2', x:"2012-01-05",y:"2012-01-10"},
-  {key: 'Lane2', x:"2012-01-12",y:"2012-01-12"},
-  {key: 'Lane2', x:"2012-01-13",y:"2012-01-20"}
+  {key: 'Lane1', start:"2012-01-01", end:"2012-01-03"},
+  {key: 'Lane1', start:"2012-01-05", end:"2012-01-10"},
+  {key: 'Lane1', start:"2012-01-12", end:"2012-01-15"},
+  {key: 'Lane1', start:"2012-01-16", end:"2012-01-20"},
+  {key: 'Lane2', start:"2012-01-01", end:"2012-01-03"},
+  {key: 'Lane2', start:"2012-01-05", end:"2012-01-10"},
+  {key: 'Lane2', start:"2012-01-12", end:"2012-01-12"},
+  {key: 'Lane2', start:"2012-01-13", end:"2012-01-20"}
 ];
 ```
 
-# Streamgraph
+## Streamgraph
+
+| Property | Description  | Type            |
+|----------|--------------|-----------------|
+| key      | Category     | String          |
+| x        | X axis value | Numeric or Date |
+| y        | Y axis value | Date            |
 
 ```js
 var data = [
@@ -185,7 +192,7 @@ var data = [
 ];
 ```
 
-# Sunburst
+## Sunburst
 
 | Property | Description                | Type            |
 |----------|----------------------------|-----------------|
@@ -204,5 +211,34 @@ var data = [
   { "id": "3", "parent": "root", "value": "0", "label": "product"},
   { "id": "3.1", "parent": "3", "value": "0", "label": "product"},
   { "id": "3.1.1", "parent": "3.1", "value": "25", "label": "cart"}
+];
+```
+
+## Scatterplot
+
+| Property | Description            | Type            |
+|----------|------------------------|-----------------|
+| key      | Data series or groups  | String          |
+| x        | Value in the X axis    | Numeric         |
+| y        | Value in the Y axis    | Numeric         |
+
+```js
+var dataArea = [
+  {key:'serie1', x:1, y:5},
+  {key:'serie1', x:2, y:15},
+  {key:'serie1', x:3, y:35},
+  {key:'serie1', x:4, y:25},
+  {key:'serie1', x:5, y:12},
+  {key:'serie1', x:6, y:0},
+  {key:'serie1', x:7, y:21},
+  {key:'serie1', x:8, y:0},
+  {key:'serie2', x:1, y:4},
+  {key:'serie2', x:2, y:4},
+  {key:'serie2', x:3, y:20},
+  {key:'serie2', x:7, y:12},
+  {key:'serie2', x:5, y:14},
+  {key:'serie2', x:6, y:9},
+  {key:'serie2', x:4, y:12},
+  {key:'serie2', x:8, y:13}
 ];
 ```
