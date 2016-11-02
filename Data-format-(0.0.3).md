@@ -19,7 +19,7 @@ Proteic.js uses the same data format for every visualisation. This format is an 
 - [Sunburst](#sunburst)
 - [Swimlane](#swimlane)
 - [Network graph](#network-graph)
-- [Scatterplot](##scatterplot)
+- [Scatterplot](#scatterplot)
 
 ## Bar chart
 
