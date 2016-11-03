@@ -1,0 +1,20 @@
+| Version history |
+| [[Scatterplot][0.0.3 (current)]] |
+
+** Creating a 
+   #+BEGIN_SRC javascript
+   var chart = new proteic.Networkgraph(data);
+   chart.draw();
+   #+END_SRC
+
+   [[example.org][Example JSFiddle]]
+
+** Configuration options
+   The default configuration can be found [[https://github.com/proteus-h2020/proteic/blob/0.0.3/src/utils/defaults/scatterplot.js][here]].
+
+*** Common configuration
+    Networkt graph uses [[Common parameters]], [[XYAxes]], [[Markers]].
+
+*** Scatterplot configuration
+    | Option                | Syntax examples         | Description                                                                                                                                   | Values                              |
+    | ~maxNumberOfElements~ | ~0~ (Unlimited), ~150~  | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives. | Integer numbers. 0 means unlimited. |
