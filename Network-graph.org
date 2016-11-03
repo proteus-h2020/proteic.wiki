@@ -15,5 +15,5 @@
 *** Common configuration
     Networkt graph uses [[Common parameters]].
 
-*** Swimlane configuration
+*** Scatterplot configuration
     Network graph doesn't require aditional configuration.
