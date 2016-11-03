@@ -104,7 +104,7 @@ var temporalData = [
 
 ## Stacked area chart
 | Property | Description  | Type                   |
-|----------+--------------+------------------------|
+|----------|--------------|------------------------|
 | key      | Category     | String                 |
 | x        | X axis value | Numeric or date String |
 | y        | Y axis value | Date String            |
@@ -146,7 +146,7 @@ var data = [
 ## Swimlane
 
 | Property | Description                | Type        |
-|----------+----------------------------+-------------|
+|----------|----------------------------|-------------|
 | key      | ID of the lane             | String      |
 | start    | Starting date of the event | Date String |
 | end      | End date of the event      | Date String |
@@ -167,7 +167,7 @@ var data = [
 ## Streamgraph
 
 | Property | Description  | Type                   |
-|----------+--------------+------------------------|
+|----------|--------------|------------------------|
 | key      | Category     | String                 |
 | x        | X axis value | Numeric or date String |
 | y        | Y axis value | Date String            |
