@@ -1,0 +1,19 @@
+| Version history |
+| [[Swimlane][0.0.3 (current)]] |
+
+** Creating a swimlane chart
+   #+BEGIN_SRC javascript
+   var swimlane = new proteic.Swimlane(data);
+   swimlane.draw();
+   #+END_SRC
+
+   [[example.org][Example JSFiddle]]
+
+** Configuration options
+   The default configuration can be found [[https://github.com/proteus-h2020/proteic/blob/0.0.3/src/utils/defaults/swimlane.js][here]].
+
+*** Common configuration
+    Swimlane uses [[Common parameters]], [[XYAxes]].
+
+*** Swimlane configuration
+    Swimlane doesn't require aditional configuration.
