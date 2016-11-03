@@ -1,13 +1,7 @@
-
-<table>
-  <tr>
-    <th colspan="2">Status of this document</th>
-  </tr>
-  <tr>
-    <td>Release</td>
-    <td>0.0.3</td>
-  </tr>
-</table>
+| Version history               |
+|-------------------------------|
+| [[Data format]]               |
+| [[0.0.1|Data format (0.0.1)]] |
 
 Proteic.js uses the same data format for every visualisation. This format is an array of data points with a set of keys that might change for each type of visualisation or chart. The format is valid in both JavaScript and JSON notation. The following is a list of examples for the current visualisations, pulled from the `examples` folder:
 
