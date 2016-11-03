@@ -3,7 +3,7 @@
 
 ** Creating a 
    #+BEGIN_SRC javascript
-   var chart = new proteic.Networkgraph(data);
+   var chart = new proteic.Scatterplot(data);
    chart.draw();
    #+END_SRC
 
