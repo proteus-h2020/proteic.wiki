@@ -73,7 +73,7 @@ barchart.draw();
 
 You can check the result in [this JSFiddle](https://jsfiddle.net/jorgeyp/pdefe99m/).
 
-## With straming data
+## With streaming data
 
 
 
