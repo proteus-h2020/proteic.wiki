@@ -6,5 +6,4 @@ This manual is intended for developers that want to contribute to Proteic adding
 4. Create the strategy class to draw the visualization, in `src/svg/strategies/`.
 5. Add the necessary components to `src/svg/components/`. You can re-use the existing ones, if possible.
 6. Add one example using your new visualization to `examples/`.
-
-// TODO
+7. Add tests and documentation.
