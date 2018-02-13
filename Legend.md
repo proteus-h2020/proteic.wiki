@@ -2,7 +2,11 @@
 |-------------------------------------|
 | [0.0.30 (current)](https://github.com/proteus-h2020/proteic/wiki/Legend) |
 
-## Legend
+## Examples
+![Horizontal legend example](https://raw.githubusercontent.com/proteus-h2020/proteic/development/images/proteic-legend-h-iris.png)
+
+## Configuration
+
 | Option           | Syntax examples | Description             | Values                     |
 |------------------|-----------------|-------------------------|----------------------------|
 | `legend`         | `true`          | Show or hide the legend | Boolean                    |
