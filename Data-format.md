@@ -243,6 +243,7 @@ var dataArea = [
 |----------|------------------------|-------------------|
 | key      | Data series or groups  | String            |
 | *        | Value in the Y axis    | Numeric or String |
+
 Any property other than key will be added as a new Y axis automatically.
 
 ```js
