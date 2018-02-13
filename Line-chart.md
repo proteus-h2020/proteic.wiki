@@ -8,7 +8,7 @@
 var linechart = new proteic.Linechart(data);
 linechart.draw();
 ```
-[Example JSFiddle](https://jsfiddle.net/jorgeyp/grh32kwm/) :chart_with_upwards_trend:
+[Example JSFiddle](https://jsfiddle.net/jorgeyp/5fnkk4tt/) :chart_with_upwards_trend:
 
 ## Configuration options
 The default configuration can be found [here](https://github.com/proteus-h2020/proteic/blob/0.0.1/src/utils/defaults/linechart.js).
