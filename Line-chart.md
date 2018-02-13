@@ -10,11 +10,20 @@ linechart.draw();
 ```
 [Example JSFiddle](https://jsfiddle.net/jorgeyp/5fnkk4tt/) :chart_with_upwards_trend:
 
-## Configuration options
+## Configuration
 The default configuration can be found [here](https://github.com/proteus-h2020/proteic/blob/0.0.1/src/utils/defaults/linechart.js).
 
 ### Common configuration
-Linechart uses [[Common parameters]], [[XYAxes]], [[Markers]], [[Legend]], [[Spinner]], [[Pause]], [[Brush]], [[Annotations]], [[Statistics]].
+Linechart uses the following modules:
+* [[Common parameters]]
+* [[XYAxes]]
+* [[Legend]]
+* [[Spinner]]
+* [[Pause]]
+* [[Brush]]
+* [[Markers]]
+* [[Annotations]]
+* [[Statistics]]
 
 ### Linechart configuration
 | Option                | Syntax examples                  | Description                                                                                                                                   | Values                                                                                                                     |
