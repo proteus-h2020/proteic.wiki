@@ -14,17 +14,18 @@ linechart.draw();
 The default configuration can be found [here](https://github.com/proteus-h2020/proteic/blob/0.0.1/src/utils/defaults/linechart.js).
 
 ### Common configuration
-Linechart uses [[Common parameters]], [[XYAxes]], [[Markers]], [[Legend]], [[Annotations]], [[Statistics]].
+Linechart uses [[Common parameters]], [[XYAxes]], [[Markers]], [[Legend]], [[Spinner]], [[Pause]], [[Brush]], [[Annotations]], [[Statistics]].
 
 ### Linechart configuration
-| Option                | Syntax examples                                 | Description                                                                                                                                                                                                                                              | Values                                                                                                                                                                     |
-|-----------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `areaOpacity`         | `0`<br>`0.4`<br>`1`                             | Opacity of the areas                                                                                                                                                                                                                                     | Float number between 0 and 1. 0 means deactivated areas.                                                                                                                   |
-| `maxNumberOfElements` | `0` (Unlimited)<br>`150`                        | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives.                                                                                                            | Integer number. 0 means unlimited.                                                                                                                                         |
+| Option                | Syntax examples                  | Description                                                                                                                                   | Values                                                                                                                     |
+|-----------------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
+| `areaOpacity`         | `0`<br>`0.4`<br>`1`              | Opacity of the areas                                                                                                                          | Float number between 0 and 1. 0 means deactivated areas.                                                                   |
+| `curve`               | `Interpolation.CURVE_MONOTONE_X` | Interpolation used between points                                                                                                             | Any of the attributes of [Interpolation.ts](https://github.com/proteus-h2020/proteic/blob/0.0.30/src/svg/Interpolation.ts) |
+| `maxNumberOfElements` | `0` (Unlimited)<br>`150`         | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives. | Integer number. 0 means unlimited.                                                                                         |
 
 ## Style 
-Not applicable as of 0.0.1 release.
+Not applicable as of 0.0.30 release.
 
 ## Tooltips
-Not applicable as of 0.0.1 release.
+Not applicable as of 0.0.30 release.
 
