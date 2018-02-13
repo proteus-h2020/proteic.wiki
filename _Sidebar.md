@@ -17,6 +17,7 @@
     * [[XYAxes]]
     * [[Legend]]
     * [[Markers]]
+    * [[Statistics]]
   - Specific parameters
     * [[Line chart]]
     * [[Bar chart]]
