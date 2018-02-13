@@ -1,12 +1,7 @@
-<table>
-  <tr>
-    <th colspan="2">Status of this document</th>
-  </tr>
-  <tr>
-    <td>Release</td>
-    <td>0.0.1</td>
-  </tr>
-</table>
+| Version history                     |
+|-------------------------------------|
+| [0.0.30 (current)](https://github.com/proteus-h2020/proteic/wiki/Line-chart) |
+| [0.0.1](https://github.com/proteus-h2020/proteic/wiki/Line-chart-(0.0.1)) |
 
 ## Creating a linechart
 ```js
