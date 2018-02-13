@@ -15,6 +15,7 @@ Proteic.js uses the same data format for every visualisation. This format is an 
 - [Swimlane](#swimlane)
 - [Network graph](#network-graph)
 - [Scatterplot](#scatterplot)
+- [Parallel coordinates](#parallel-coordinates)
 
 ## Bar chart
 
@@ -234,5 +235,41 @@ var dataArea = [
   {key:'serie2', x:6, y:9},
   {key:'serie2', x:4, y:12},
   {key:'serie2', x:8, y:13}
+];
+```
+## Parallel coordinates
+
+| Property | Description            | Type              |
+|----------|------------------------|-------------------|
+| key      | Data series or groups  | String            |
+| *        | Value in the Y axis    | Numeric or String |
+Any property other than key will be added as a new Y axis automatically.
+
+```js
+  var dataParallel = [	// missing some dimensions
+  {key: 'Brougham', 'economy (mpg)': 13,
+  'cylinders': 8, 'power (hp)': 175,	// missing 'displacement (cc)'
+  'weight (lb)': 3821, '0-60 mph (s)': 11, 'year': 73 },
+  {key: 'DPL', 'economy (mpg)': 15,
+  'cylinders': 8, 'displacement (cc)': 390, 'power (hp)': 190,
+  'weight (lb)': 3850, '0-60 mph (s)': 8.5, 'year': 70 },
+  {key: 'SST',	// missing 'economy (mpg)'
+  'cylinders': 8, 'displacement (cc)': 304, 'power (hp)': 150,
+  'weight (lb)': 3672, '0-60 mph (s)': 11.5, 'year': 72 },
+  {key: 'Concord DL6', 'economy (mpg)': 20.2,
+  'cylinders': 6, 'displacement (cc)': 232, 'power (hp)': 90,
+  'weight (lb)': 3265, '0-60 mph (s)': 18.2, 'year': 79 },
+  {key: 'Concord DL', 'economy (mpg)': 18.1,
+  'cylinders': 6, 'displacement (cc)': 258, 'power (hp)': 120,
+  'weight (lb)': 3410, '0-60 mph (s)': 15.1, 'year': 78 },
+  {key: 'Concord DL', 'economy (mpg)': 23,
+  'cylinders': 4, 'displacement (cc)': 151, 'power (hp)': 100,
+  'weight (lb)': 3035, '0-60 mph (s)': 20.5, 'year': 82 },
+  {key: 'Concord', 'economy (mpg)': 19.4,
+  'cylinders': 6, 'power (hp)': 90,	// missing 'displacement (cc)'
+  'weight (lb)': 3210, '0-60 mph (s)': 17.2, 'year': 78 },
+  {key: 'Concord', 'economy (mpg)': 24.3,
+  'cylinders': 4, 'displacement (cc)': 151, 'power (hp)': 90,
+  'weight (lb)': 3003, '0-60 mph (s)': 20.1, 'year': 80 }
 ];
 ```
