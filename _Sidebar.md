@@ -2,7 +2,7 @@
 
 # Proteic
 - [[Home]]
-- [Proteic site](http://proteus-h2020.github.io/proteic/index.html)
+- [Proteic site](https://proteic.js.org/)
 - [Proteus Backend site](http://proteus-h2020.github.io/proteus-backend/index.html)
 - [Proteus site](http://proteus-bigdata.com/)
 
