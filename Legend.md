@@ -3,6 +3,7 @@
 | [0.0.30 (current)](https://github.com/proteus-h2020/proteic/wiki/Legend) |
 
 ## Examples
+![Vertical legend example](https://raw.githubusercontent.com/proteus-h2020/proteic/development/images/proteic-legend-v-intervals.png)
 ![Horizontal legend example](https://raw.githubusercontent.com/proteus-h2020/proteic/development/images/proteic-legend-h-iris.png)
 
 ## Configuration
