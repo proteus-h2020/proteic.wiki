@@ -15,6 +15,7 @@
 - [[Configuration]]
   - [[Common parameters]]
     * [[XYAxes]]
+    * [[Legend]]
     * [[Markers]]
   - Specific parameters
     * [[Line chart]]
@@ -25,6 +26,7 @@
     * [[Sunburst]]
     * [[Swimlane]]
     * [[Network graph]]
+    * [[Parallel coordinates]]
 - [[Events]]
 - [[Colours]]
 
