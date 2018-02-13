@@ -247,7 +247,9 @@ var dataArea = [
 Any property other than key will be added as a new Y axis automatically.
 
 ```js
-  var dataParallel = [	// missing some dimensions
+  // Data from: https://bl.ocks.org/mbostock/1341021
+  // missing some dimensions
+  var dataParallel = [
   {key: 'Brougham', 'economy (mpg)': 13,
   'cylinders': 8, 'power (hp)': 175,	// missing 'displacement (cc)'
   'weight (lb)': 3821, '0-60 mph (s)': 11, 'year': 73 },
