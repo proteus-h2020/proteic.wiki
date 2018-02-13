@@ -23,9 +23,4 @@ Linechart uses [[Common parameters]], [[XYAxes]], [[Markers]], [[Legend]], [[Spi
 | `curve`               | `Interpolation.CURVE_MONOTONE_X` | Interpolation used between points                                                                                                             | Any of the attributes of [Interpolation.ts](https://github.com/proteus-h2020/proteic/blob/0.0.30/src/svg/Interpolation.ts) |
 | `maxNumberOfElements` | `0` (Unlimited)<br>`150`         | Maximum number of elements displayed in the chart when using real-time data. Old elements will be removed from the chart as new data arrives. | Integer number. 0 means unlimited.                                                                                         |
 
-## Style 
-Not applicable as of 0.0.30 release.
-
-## Tooltips
-Not applicable as of 0.0.30 release.
 
