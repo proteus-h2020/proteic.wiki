@@ -5,23 +5,26 @@
 | [0.0.1](https://github.com/proteus-h2020/proteic/wiki/Getting-started-(0.0.1)) |
 
 # Get Proteic.js
-You can [download the latest release](https://github.com/proteus-h2020/proteic/releases) and include the `proteic.js` script found in the `dist/` directory into your HTML. You also need to include the latest release of [D3](https://d3js.org/) v4:
+You can [download the latest release](https://github.com/proteus-h2020/proteic/releases) and include the `proteic.js` script and `proteic.css` styles found in the `dist/` directory into your HTML. You also need to include the latest release of [D3](https://d3js.org/) v4:
 
 ```html
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
 <script type="text/javascript" src="proteic.js"></script>
+<link rel="stylesheet" href="proteic.css">
 ```
 
 Another option is to use the [RawGit](http://rawgit.com/) CDN pointing to the 0.0.30 release:
 ```html
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
 <script type="text/javascript" src="https://cdn.rawgit.com/proteus-h2020/proteic/0.0.30/dist/proteic.js"></script>
+<link rel="stylesheet" href="https://cdn.rawgit.com/proteus-h2020/proteic/0.0.30/dist/proteic.css">
 ```
 
 Alternatively, you can get the latest development version of Proteic.js from [RawGit](http://rawgit.com/). **Warning:** this version may break :sweat_smile::
 ```html
 <script type="text/javascript" src="https://d3js.org/d3.v4.min.js"></script>
-<script type="text/javascript" src="https://cdn.rawgit.com/proteus-h2020/proteic/development/dist/proteic.js"></script>
+<script type="text/javascript" src="https://cdn.rawgit.com/proteus-h2020/proteic/development/dist/proteic.js">
+<link rel="stylesheet" href="https://cdn.rawgit.com/proteus-h2020/proteic/development/dist/proteic.css"></script>
 ```
 
 # Creating a chart
@@ -72,7 +75,7 @@ Finally, we draw the bar chart:
 barchart.draw();
 ```
 
-You can check the result in [this JSFiddle](https://jsfiddle.net/jorgeyp/pdefe99m/).
+You can check the result in [this JSFiddle](https://jsfiddle.net/jorgeyp/b34hxsvg/).
 
 ## With streaming data
 
