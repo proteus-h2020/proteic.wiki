@@ -11,7 +11,7 @@
 - [[Data format]]
 - [[Data sources]]
  - [[WebSocket]]
-- [[Available visualisations]]
+- [[Available visualizations]]
 - [[Configuration]]
   - [[Common parameters]]
     * [[XYAxes]]
