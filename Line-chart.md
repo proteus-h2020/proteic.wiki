@@ -14,7 +14,7 @@ linechart.draw();
 The default configuration can be found [here](https://github.com/proteus-h2020/proteic/blob/0.0.1/src/utils/defaults/linechart.js).
 
 ### Common configuration
-Linechart uses [[Common parameters]], [[XYAxes]], [[Markers]].
+Linechart uses [[Common parameters]], [[XYAxes]], [[Markers]], [[Legend]], [[Annotations]], [[Statistics]].
 
 ### Linechart configuration
 | Option                | Syntax examples                                 | Description                                                                                                                                                                                                                                              | Values                                                                                                                                                                     |
