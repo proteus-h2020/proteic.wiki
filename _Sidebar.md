@@ -14,11 +14,7 @@
 - [[Available visualizations]]
 - [[Configuration]]
   - [[Common parameters]]
-    * [[XYAxes]]
-    * [[Legend]]
-    * [[Markers]]
-    * [[Statistics]]
-  - Specific parameters
+  - Chart specific parameters
     * [[Line chart]]
     * [[Bar chart]]
     * [[Stacked area chart]]
@@ -28,6 +24,11 @@
     * [[Swimlane]]
     * [[Network graph]]
     * [[Parallel coordinates]]
+  - Modules configuration
+    * [[XYAxes]]
+    * [[Legend]]
+    * [[Markers]]
+    * [[Statistics]]
 - [[Events]]
 - [[Colours]]
 - [[Statistics]]
