@@ -8,7 +8,7 @@
   </tr>
 </table>
 
-This page describes the configuration process applicable for every visualisation in Proteic.js. The specific parameters of each visualisation can be found in their wiki pages ([[Available visualisations]])
+This page describes the configuration process applicable for every visualisation in Proteic.js. The specific parameters of each visualisation can be found in their wiki pages ([[Available visualizations]])
 
 # Configuration object
 You can pass a configuration object to the constructor of each new chart. For example:
