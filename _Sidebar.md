@@ -29,7 +29,8 @@
     * [[Legend]]
     * [[Markers]]
     * [[Confidence band]]
-- [[Events]]
 - [[Colours]]
 - [[Statistics]]
+- [[Annotations]]
+
 
