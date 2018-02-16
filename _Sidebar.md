@@ -19,6 +19,7 @@
     * [[Bar chart]]
     * [[Stacked area chart]]
     * [[Streamgraph]]
+    * [[Heatmap]]
     * [[Gauge]]
     * [[Sunburst]]
     * [[Swimlane]]
