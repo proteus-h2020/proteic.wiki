@@ -24,7 +24,7 @@
     * [[Swimlane]]
     * [[Network graph]]
     * [[Parallel coordinates]]
-  - Components configuration
+  - Components parameters
     * [[XYAxes]]
     * [[Legend]]
     * [[Markers]]
