@@ -11,7 +11,7 @@
 This page describes the configuration process applicable for every visualisation in Proteic.js. The specific parameters of each visualisation can be found in their wiki pages ([[Available visualizations]])
 
 # Configuration object
-You can pass a configuration object to the constructor of each new chart. For example:
+You can pass a configuration object to the constructor of each new chart. Any parameter set this way will override the [default configuration](https://github.com/proteus-h2020/proteic/tree/development/src/utils/defaults) of the chart. For example:
 ```js
 var chart = new proteic.Linechart(data, { width: 100, area: true });
 ```
