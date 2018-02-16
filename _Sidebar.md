@@ -30,4 +30,5 @@
     * [[Parallel coordinates]]
 - [[Events]]
 - [[Colours]]
+- [[Statistics]]
 
