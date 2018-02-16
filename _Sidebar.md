@@ -24,11 +24,11 @@
     * [[Swimlane]]
     * [[Network graph]]
     * [[Parallel coordinates]]
-  - Modules configuration
+  - Components configuration
     * [[XYAxes]]
     * [[Legend]]
     * [[Markers]]
-    * [[Statistics]]
+    * [[Confidence band]]
 - [[Events]]
 - [[Colours]]
 - [[Statistics]]
