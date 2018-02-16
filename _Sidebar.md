@@ -10,7 +10,7 @@
 - [[Getting started]]
 - [[Data format]]
 - [[Data sources]]
- - [[WebSocket]]
+  - [[WebSocket]]
 - [[Available visualizations]]
 - [[Configuration]]
   - [[Common parameters]]
